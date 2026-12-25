@@ -1,11 +1,22 @@
-<div align="center">
+# Media Library
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Organized collection of **fonts**, **images**, and **videos**.
 
-  <h1>Built with AI Studio</h2>
+## Adding New Assets
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Drop files anywhere inside:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- `public/assets/fonts/` (`.woff2`, `.ttf`, `.otf`, `.woff`)
+- `public/assets/images/` (`.png`, `.jpg`, `.jpeg`, `.gif`, `.webp`, `.svg`)
+- `public/assets/videos/` (`.mp4`, `.webm`, `.mov`)
 
-</div>
+Any subfolder you create automatically becomes a category. Running `npm run dev` or `npm run build` (including on Vercel) scans the folders and updates the site automatically.
+
+## Deploy
+
+Push to GitHub and import into **Vercel** — it builds directly as a static Vite site (`dist/`).
+
+```bash
+npm install
+npm run dev
+```
