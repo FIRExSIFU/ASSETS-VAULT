@@ -1,6 +1,0 @@
-{
-  "name": "Myb Sifat Asset Vault",
-  "description": "Cleanly organized collection of 200 verified fonts and 38 images extracted from FIRExSIFU/myb-sifat, ready to browse and push to GitHub.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
